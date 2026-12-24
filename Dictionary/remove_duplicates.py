@@ -2,4 +2,4 @@ dict1 = {'id1': {'student_name': 'sanjith', 'class': 'C', 'subjects': 'maths, en
 result = {}
 seen_list = []
 for studentinf, details in dict1.items:
-    unique_list = {details('student_name'), details}
+    unique_list = {details('student_name'), details('class'), details('subjects')}
